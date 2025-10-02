@@ -1,4 +1,6 @@
-# 6.1040 Social Media Frontend Starter Code
+# GoldenBook (6.1040 Project)
+
+GoldenBook is the next app designed for elderly individuals -- it will focus on building community and connection for elderly individuals who are more prone to social isolation. It will also have features to help mitigate privacy and security risks that current social media apps lack and that elderly citizens are more susceptible to.
 
 ## Getting Started
 
