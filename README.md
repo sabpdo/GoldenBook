@@ -2,6 +2,21 @@
 
 GoldenBook is the next app designed for elderly individuals -- it will focus on building community and connection for elderly individuals who are more prone to social isolation. It will also have features to help mitigate privacy and security risks that current social media apps lack and that elderly citizens are more susceptible to.
 
+
+## Features 
+
+### Messaging
+<img width="620" height="386" alt="Screenshot 2025-10-01 at 10 12 59 PM" src="https://github.com/user-attachments/assets/f40c381b-b190-4850-b627-549ab7527bbf" />
+
+### Community Board
+<img width="619" height="509" alt="Screenshot 2025-10-01 at 10 13 13 PM" src="https://github.com/user-attachments/assets/1192e2b4-5f53-450f-8c8f-1639c8b8a70f" />
+
+### Habit Tracking
+<img width="616" height="386" alt="Screenshot 2025-10-01 at 10 13 41 PM" src="https://github.com/user-attachments/assets/69e5f08d-1219-4720-951a-b16495de6a94" />
+
+### Authorizations
+<img width="615" height="535" alt="Screenshot 2025-10-01 at 10 13 58 PM" src="https://github.com/user-attachments/assets/e519091a-6b68-413c-9992-01776fe6aca8" />
+
 ## Getting Started
 
 If you are using VSCode/VSCodium, install the ESLint and Prettier extensions.
