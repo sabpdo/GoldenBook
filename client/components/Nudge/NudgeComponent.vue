@@ -48,9 +48,6 @@ onMounted(() => {
       <button @click="closeNudge" class="close">✕</button>
       <p class="nudge-header">👋 You have a nudge from {{ props.nudge.from }}!</p>
       <p class="nudge-time">Received at: {{ formattedTime }}</p>
-      <div class="nudge-message">
-        <p>Just a friendly reminder to check in and message your friends!</p>
-      </div>
     </div>
   </transition>
 </template>

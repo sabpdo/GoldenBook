@@ -5,7 +5,6 @@ import PostListComponent from "@/components/Post/PostListComponent.vue";
 <template>
   <main>
     <h1>Community Board</h1>
-    <p>Learn about what's happening in your community!</p>
     <section>
       <PostListComponent />
     </section>

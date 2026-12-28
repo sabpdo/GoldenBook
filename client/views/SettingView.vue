@@ -35,7 +35,6 @@ async function delete_() {
 
       <div class="setting-subsection">
         <h2>Your Social Wellness Notifications</h2>
-        <p class="description">Remind me to stay connected with friends and family!</p>
         <CreateSocialWellnessNotification />
       </div>
 
@@ -46,7 +45,6 @@ async function delete_() {
 
       <div class="setting-subsection">
         <h2>Manage Your Authorizations</h2>
-        <p class="description">View and edit who has control over your account.</p>
         <AuthorizationComponentList />
       </div>
     </section>

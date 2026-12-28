@@ -5,7 +5,6 @@ import StreakListComponent from "@/components/Record/StreakListComponent.vue";
 <template>
   <main>
     <h1>Habit Tracking</h1>
-    <p>Keep track of good habits!</p>
     <StreakListComponent />
   </main>
 </template>
