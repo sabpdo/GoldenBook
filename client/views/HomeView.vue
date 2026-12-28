@@ -45,6 +45,8 @@ const { currentUsername, isLoggedIn } = storeToRefs(useUserStore());
 }
 
 .link-button {
+  display: inline-block;
+  line-height: 1.4;
   color: #00796b;
   font-weight: 500;
   text-decoration: none;
@@ -58,5 +60,21 @@ const { currentUsername, isLoggedIn } = storeToRefs(useUserStore());
 .link-button:hover {
   background-color: #00796b;
   color: white;
+}
+</style>
+
+<style scoped>
+@media (max-width: 640px) {
+  .landing-page {
+    height: auto;
+    min-height: 100vh;
+  }
+  .hero-subtitle {
+    font-size: 1rem;
+    line-height: 2.2;
+  }
+  .link-button {
+    padding: 6px 14px;
+  }
 }
 </style>

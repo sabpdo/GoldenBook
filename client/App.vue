@@ -85,6 +85,25 @@ a {
   padding: 0.25em;
 }
 
+@media (max-width: 640px) {
+  nav {
+    padding: 0.75em 1em;
+    gap: 0.5em;
+  }
+  h1 {
+    font-size: 1.4em;
+    white-space: nowrap;
+  }
+  a {
+    font-size: medium;
+    white-space: nowrap;
+  }
+  ul {
+    gap: 0.25em;
+    padding: 0;
+  }
+}
+
 ul {
   list-style-type: none;
   margin-left: auto;
