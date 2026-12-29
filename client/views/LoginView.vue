@@ -6,7 +6,12 @@ import RegisterForm from "@/components/Login/RegisterForm.vue";
 <template>
   <section class="login">
     <section class="page-section">
-      <h1>Please login or register!</h1>
+      <h1>Golden Book</h1>
+      <p class="intro">
+        Golden Book helps older adults stay connected through community,
+        messaging, and habit tracking in a safer, simpler social space.
+      </p>
+      <h2>Please login or register!</h2>
       <main class="row">
         <LoginForm />
         <RegisterForm />
@@ -26,5 +31,16 @@ import RegisterForm from "@/components/Login/RegisterForm.vue";
 
 .page-section {
   padding: 8%;
+  text-align: center;
+}
+
+.intro {
+  max-width: 34rem;
+  margin: 0.5rem auto 1rem;
+  line-height: 1.5;
+}
+
+.row {
+  text-align: left;
 }
 </style>
