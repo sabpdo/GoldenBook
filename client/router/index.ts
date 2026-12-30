@@ -4,13 +4,9 @@ import { createRouter, createWebHistory } from "vue-router";
 import { useUserStore } from "@/stores/user";
 import HomeView from "../views/HomeView.vue";
 import LoginView from "../views/LoginView.vue";
-import NotFoundView from "../views/NotFoundView.vue";
-import SettingView from "../views/SettingView.vue";
-import StreakTrackingView from "../views/StreakTrackingView.vue";
-import MessageView from "../views/MessageView.vue";
-import ProfileView from "../views/ProfileView.vue";
-import CommunityBoardComponent from "../views/CommunityBoardView.vue";
 
+// Home and Login are the landing routes and stay in the initial bundle;
+// every other view (and its components) loads on first navigation.
 const router = createRouter({
   history: createWebHistory(),
   routes: [
@@ -22,12 +18,12 @@ const router = createRouter({
     {
       path: "/profile",
       name: "Profile",
-      component: ProfileView,
+      component: () => import("../views/ProfileView.vue"),
     },
     {
       path: "/setting",
       name: "Settings",
-      component: SettingView,
+      component: () => import("../views/SettingView.vue"),
       meta: { requiresAuth: true },
     },
     {
@@ -45,31 +41,31 @@ const router = createRouter({
     {
       path: "/streaks",
       name: "Habit Tracking",
-      component: StreakTrackingView,
+      component: () => import("../views/StreakTrackingView.vue"),
       meta: { requiresAuth: true },
     },
     {
       path: "/messages",
       name: "Messages",
-      component: MessageView,
+      component: () => import("../views/MessageView.vue"),
       meta: { requiresAuth: true },
     },
     {
       path: "/profile",
       name: "Profile",
-      component: ProfileView,
+      component: () => import("../views/ProfileView.vue"),
       meta: { requiresAuth: true },
     },
     {
       path: "/posts",
       name: "Community Board",
-      component: CommunityBoardComponent,
+      component: () => import("../views/CommunityBoardView.vue"),
       meta: { requiresAuth: true },
     },
     {
       path: "/:catchAll(.*)",
       name: "not-found",
-      component: NotFoundView,
+      component: () => import("../views/NotFoundView.vue"),
     },
   ],
 });

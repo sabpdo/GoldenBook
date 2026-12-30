@@ -11,6 +11,11 @@ export default defineConfig({
       "@": join(__dirname, "client"),
     },
   },
+  build: {
+    target: "es2020",
+    modulePreload: { polyfill: false },
+    reportCompressedSize: false,
+  },
   server: {
     proxy: {
       "/api": {
